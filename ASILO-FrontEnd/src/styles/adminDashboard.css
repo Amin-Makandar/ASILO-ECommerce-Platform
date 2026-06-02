@@ -1,0 +1,128 @@
+.admin-header-glass {
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(20px);
+}
+
+.premium-kpi-card {
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.7);
+}
+
+.premium-shell {
+  border-radius: 20px;
+  background: rgba(255,255,255,0.7);
+}
+
+.premium-btn {
+  border-radius: 999px;
+  background: black;
+  color: white;
+}
+
+.premium-select {
+  border-radius: 999px;
+}
+
+.kpi-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.05);
+  font-size: 20px;
+}
+
+.admin-action-card-glass {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(18px);
+  text-decoration: none;
+  color: #111;
+  transition: all 0.25s ease;
+}
+
+.admin-action-card-glass:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.chart-card {
+  border-radius: 24px;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.order-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+.admin-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #111;
+  text-decoration: none;
+}
+
+.insight-card {
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(20px);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s;
+}
+
+.insight-card:hover {
+  transform: translateY(-4px);
+}
+
+.insight-icon {
+  font-size: 22px;
+}
+
+.insight-text {
+  font-size: 0.95rem;
+}
+
+.alert {
+  border-radius: 12px;
+}
+
+.chart-tooltip {
+  background: white;
+  padding: 10px 14px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  font-size: 0.85rem;
+}
+
+.legend-item:hover {
+  transform: translateX(5px);
+  transition: 0.2s;
+}

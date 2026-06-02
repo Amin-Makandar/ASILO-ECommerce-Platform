@@ -1,0 +1,51 @@
+/* ============================= */
+/* MODERN PAGINATION */
+/* ============================= */
+
+.modern-pagination {
+  gap: 6px;
+}
+
+/* base */
+.modern-pagination .page-link {
+  position: relative;
+  background: #f1f1f1 !important;
+  color: #111 !important;
+  border: none !important;
+  border-radius: 999px !important;
+  padding: 8px 14px;
+  font-weight: 500;
+  overflow: hidden;
+  transition: all 0.25s ease;
+}
+
+/* hover */
+.modern-pagination .page-link:hover {
+  background: #e5e5e5 !important;
+}
+
+/* active */
+.modern-pagination .modern-active {
+  color: #fff !important;
+  background: #111 !important;
+}
+
+/* animated pill */
+.active-pill {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: #111;
+  z-index: -1;
+}
+
+/* disabled */
+.modern-pagination .page-item.disabled .page-link {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+/* remove bootstrap focus */
+.modern-pagination .page-link:focus {
+  box-shadow: none !important;
+}

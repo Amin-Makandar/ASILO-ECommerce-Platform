@@ -1,0 +1,16 @@
+.footer-shell {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.88),
+    rgba(244, 245, 247, 0.78)
+  );
+}
+
+.footer-accordion .accordion-button {
+  font-weight: 600;
+  color: var(--app-text);
+}
+
+.footer-accordion .accordion-button::after {
+  transform: scale(0.85);
+}

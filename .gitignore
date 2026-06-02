@@ -1,0 +1,42 @@
+# =========================
+# FRONTEND
+# =========================
+ASILO-FrontEnd/node_modules/
+ASILO-FrontEnd/dist/
+
+# =========================
+# BACKEND
+# =========================
+ASILO-BackEnd/target/
+ASILO-BackEnd/logs/
+
+# Eclipse / STS
+ASILO-BackEnd/.metadata/
+ASILO-BackEnd/.settings/
+ASILO-BackEnd/.classpath
+ASILO-BackEnd/.project
+ASILO-BackEnd/.factorypath
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Eclipse Metadata
+.metadata/
+**/.metadata/
+
+# Uploads
+ASILO-BackEnd/uploads/
+
+# Spring Build
+ASILO-BackEnd/target/
+
+# Logs
+ASILO-BackEnd/logs/
+
+# Frontend
+ASILO-FrontEnd/node_modules/
+ASILO-FrontEnd/dist/

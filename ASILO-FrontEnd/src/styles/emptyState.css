@@ -1,0 +1,10 @@
+.empty-icon {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(17, 17, 17, 0.05);
+  font-size: 1.35rem;
+}

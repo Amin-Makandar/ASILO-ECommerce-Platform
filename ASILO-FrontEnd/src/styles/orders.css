@@ -1,0 +1,77 @@
+/* ============================= */
+/* ORDERS PAGE */
+/* ============================= */
+
+.orders-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.order-card {
+  transition: all 0.25s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 25px 70px rgba(17, 17, 17, 0.1);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-id {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.order-total {
+  color: var(--app-muted);
+}
+
+/* ============================= */
+/* ORDER DETAILS */
+/* ============================= */
+
+.order-detail-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-item-name {
+  font-weight: 600;
+}
+
+.order-item-qty {
+  font-size: 0.85rem;
+  color: var(--app-muted);
+}
+
+/* ============================= */
+/* TIMELINE */
+/* ============================= */
+
+.timeline-dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 999px;
+  background: #d5d7db;
+}
+
+.timeline-dot.active {
+  background: #111111;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cursor-pointer:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 50px rgba(17, 17, 17, 0.1);
+}

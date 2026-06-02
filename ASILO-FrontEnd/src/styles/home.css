@@ -1,0 +1,176 @@
+/* ============================= */
+/* HOME SECTION WRAPPER */
+/* ============================= */
+.home-section {
+  position: relative;
+  z-index: 1; /* 🔥 FIX: prevent overlap issues */
+}
+
+/* container max width consistency */
+.home-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ============================= */
+/* SECTION SPACING */
+/* ============================= */
+.home-section {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* ============================= */
+/* FILTER PANEL (LEFT SIDE) */
+/* ============================= */
+.filter-panel {
+  position: sticky;
+  top: 110px;
+
+  z-index: 5; /* 🔥 ensure it doesn't cover products */
+
+  border-radius: var(--app-radius);
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid var(--app-border);
+  box-shadow: var(--app-shadow);
+
+  transition: all 0.3s ease;
+}
+
+.filter-panel:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+}
+
+/* ============================= */
+/* FILTER INPUT */
+/* ============================= */
+.filter-panel .form-control,
+.filter-panel .form-select {
+  border-radius: 999px;
+  background: rgba(17, 17, 17, 0.04);
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.filter-panel .form-control:focus,
+.filter-panel .form-select:focus {
+  background: rgba(17, 17, 17, 0.06);
+  box-shadow: none;
+  border-color: rgba(17,17,17,0.08);
+}
+
+/* ============================= */
+/* CATEGORY BUTTONS */
+/* ============================= */
+.category-btn {
+  border-radius: 999px;
+  font-size: 0.9rem;
+  transition: all 0.25s ease;
+}
+
+.category-btn.btn-light {
+  background: rgba(17,17,17,0.04);
+  border: none;
+}
+
+.category-btn.btn-light:hover {
+  background: rgba(17,17,17,0.08);
+}
+
+.category-btn.btn-dark {
+  background: #111;
+  color: #fff;
+}
+
+/* ============================= */
+/* CATEGORY CHIP (MODERN) */
+/* ============================= */
+.category-chip {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #f1f1f1;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.category-chip:hover {
+  background: #e5e5e5;
+}
+
+.category-chip.active {
+  background: #111;
+  color: #fff;
+}
+
+/* ============================= */
+/* PRODUCTS HEADER */
+/* ============================= */
+.products-meta {
+  font-size: 0.9rem;
+  color: var(--app-muted);
+}
+
+/* ============================= */
+/* PRODUCT GRID */
+/* ============================= */
+.product-grid {
+  position: relative;
+  z-index: 2; /* 🔥 FIX: bring above overlay issues */
+}
+
+/* ============================= */
+/* GRID ITEMS FIX */
+/* ============================= */
+.product-grid > div {
+  position: relative;
+  z-index: 2;
+}
+
+/* ============================= */
+/* REMOVE BROKEN HOVER FADE */
+/* ============================= */
+.product-grid:hover .product-card {
+  opacity: 1; /* 🔥 FIX: was hiding cards */
+}
+
+.product-grid .product-card:hover {
+  opacity: 1;
+}
+
+/* ============================= */
+/* PAGINATION WRAPPER */
+/* ============================= */
+.pagination-wrapper {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+/* ============================= */
+/* EMPTY / ERROR STATE */
+/* ============================= */
+.state-wrapper {
+  padding: 4rem 0;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+@media (max-width: 1199px) {
+  .filter-panel {
+    position: static;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}

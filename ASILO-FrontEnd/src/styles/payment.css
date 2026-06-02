@@ -1,0 +1,79 @@
+.payment-page {
+  min-height: 100vh;  /* 🔥 FIXES BLANK SCREEN */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f5f7;
+  padding-top: 80px;
+}
+
+.payment-card-premium {
+  width: 420px;
+  max-width: 95%;
+  padding: 28px;
+  border-radius: 24px;
+
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(20px);
+
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(0,0,0,0.03);
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.payment-option:hover {
+  background: rgba(0,0,0,0.06);
+}
+
+.payment-option.active {
+  background: black;
+  color: white;
+}
+
+.premium-input {
+  border-radius: 999px;
+  padding: 12px 16px;
+}
+
+.payment-summary {
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.03);
+}
+
+/* Razorpay fake modal */
+.razorpay-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.razorpay-modal {
+  width: 350px;
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  text-align: center;
+}
