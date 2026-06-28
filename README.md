@@ -1,205 +1,153 @@
-# 🛒 ASILO E-Commerce Platform
+# 🛒 ASILO – Full Stack E-Commerce Platform
 
-A modern **Full-Stack E-Commerce Web Application** built using **React, Spring Boot, Spring Security, JWT Authentication, Hibernate, and MySQL**. The project simulates a real-world online shopping platform with secure authentication, product management, cart and wishlist functionality, checkout workflow, payment simulation, order management, and an admin dashboard.
+## Production-Style E-Commerce Application
 
----
-
-## 🚀 Features
-
-### User Module
-
-* User Registration & Login
-* JWT Authentication & Authorization
-* Browse Products
-* Product Details
-* Search & Category Filtering
-* Pagination
-* Shopping Cart
-* Wishlist Management
-* Checkout
-* Payment Simulation
-* Order History
-* Order Tracking
-* Order Cancellation
-
-### Admin Module
-
-* Dashboard
-* Product Management (CRUD)
-* Category Management
-* Order Management
-* Update Order Status
+Built with **React • Spring Boot • Spring Security • JWT • Hibernate • JPA • MySQL**
 
 ---
 
-## 🛠️ Tech Stack
+## 📖 Project Overview
+
+ASILO is a production-style full-stack E-Commerce Platform designed to simulate a modern online shopping experience. It demonstrates secure authentication, role-based authorization, RESTful API development, responsive UI, and scalable layered architecture.
+
+### ✨ Key Features
+
+- JWT Authentication & Authorization
+- Product Catalog & Search
+- Wishlist Management
+- Shopping Cart
+- Checkout & Payment Simulation
+- Order Management
+- Admin Dashboard
+- Responsive UI
+- REST APIs
+
+---
+
+## 🛠 Technology Stack
 
 ### Frontend
-
-* React (Vite)
-* React Router DOM
-* Bootstrap 5
-* Axios
-* Context API
-* Framer Motion
-* React Toastify
+- React (Vite)
+- Bootstrap 5
+- Axios
+- React Router DOM
+- Context API
 
 ### Backend
-
-* Spring Boot
-* Spring Security
-* JWT Authentication
-* Spring Data JPA
-* Hibernate
+- Spring Boot
+- Spring Security
+- JWT
+- Hibernate
+- Spring Data JPA
 
 ### Database
-
-* MySQL
+- MySQL
 
 ### Tools
-
-* Git
-* GitHub
-* Postman
-* VS Code
-* Spring Tool Suite (STS)
+- Git
+- GitHub
+- Postman
+- VS Code
+- STS
 
 ---
 
-## 🏗️ Architecture
+## 🏗 Architecture
 
 ```text
-React Frontend
-        │
-        ▼
-REST APIs (Axios)
-        │
-        ▼
-Spring Boot Controller
-        │
-        ▼
-Service Layer
-        │
-        ▼
-Repository Layer
-        │
-        ▼
-Hibernate / JPA
-        │
-        ▼
-MySQL Database
+React
+  ↓
+Axios
+  ↓
+REST API
+  ↓
+Controller
+  ↓
+Service
+  ↓
+Repository
+  ↓
+Hibernate/JPA
+  ↓
+MySQL
 ```
 
 ---
 
-## 📂 Project Structure
+## 📸 Application Screenshots
 
-```text
-ASILO
-│
-├── ASILO-FrontEnd
-│     ├── src
-│     ├── public
-│     ├── package.json
-│     └── vite.config.js
-│
-└── ASILO-BackEnd
-      ├── controller
-      ├── service
-      ├── repository
-      ├── entity
-      ├── dto
-      ├── security
-      ├── config
-      └── pom.xml
-```
+### Home
+![Home](screenshots/Home.png)
 
----
+### Login
+![Login](screenshots/Login.png)
 
-## 🗄️ Database
+### Signup
+![Signup](screenshots/Signup.png)
 
-Main Tables:
+### Products
+![Products](screenshots/Products.png)
 
-* User
-* Category
-* Product
-* Cart
-* CartItem
-* Wishlist
-* WishlistItem
-* Orders
-* OrderItem
+### Product Details
+![Product Details](screenshots/Product_Details.png)
 
-The database is normalized up to **Third Normal Form (3NF)** to reduce redundancy and maintain data integrity.
+### Cart
+![Cart](screenshots/Cart_Items.png)
 
----
+### Wishlist
+![Wishlist](screenshots/Wishlist_Product.png)
 
-## 🔐 Security
+### Payment
+![Payment](screenshots/Payment_Interface.png)
 
-* JWT Authentication
-* Role-Based Authorization
-* Spring Security
-* Protected Routes
-* Secure REST APIs
+### Payment Successful
+![Payment Success](screenshots/Payment_Successful_Interface.png)
+
+### Orders
+![Orders](screenshots/Orders_History.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/Admin_Dashboard.png)
+
+### Product Management
+![Product Management](screenshots/Admin_Products_Controls_Interface.png)
+
+### Product Update
+![Product Update](screenshots/Admin_Products_Update.png)
+
+### Order Management
+![Order Management](screenshots/Admin_Order_History_Tracking.png)
+
+### Category Management
+![Category Management](screenshots/Admin_Category_Management.png)
 
 ---
 
-## ⚙️ Installation
-
-### Clone Repository
+## ⚙ Installation
 
 ```bash
 git clone https://github.com/Amin-Makandar/ASILO-ECommerce-Platform.git
-```
-
-### Frontend
-
-```bash
 cd ASILO-FrontEnd
 npm install
 npm run dev
 ```
 
-### Backend
+Backend:
 
 ```bash
 cd ASILO-BackEnd
 ./mvnw spring-boot:run
 ```
 
-Configure the MySQL database in:
-
-```text
-src/main/resources/application.properties
-```
-
 ---
 
-## 📌 Current Status
+## 🚀 Future Enhancements
 
-* ✅ Frontend Completed
-* ✅ Backend Completed
-* ✅ Database Completed
-* ✅ Authentication
-* ✅ Cart
-* ✅ Wishlist
-* ✅ Checkout
-* ✅ Payment Simulation
-* ✅ Orders
-* ✅ Admin Dashboard
-
----
-
-<!-- ## 🚀 Future Enhancements
-
-* Real Razorpay Integration
-* Docker
-* CI/CD Pipeline
-* AWS Deployment
-* Kubernetes
-* Email Notifications
-* Invoice Generation
-* Product Reviews & Ratings -->
+- Docker
+- AWS
+- CI/CD
+- Kubernetes
+- Real Payment Gateway
 
 ---
 
@@ -207,12 +155,4 @@ src/main/resources/application.properties
 
 **Amin Mohammadsharif Makandar**
 
-Master of Computer Applications (MCA)
-
-PES Modern College of Engineering, Pune
-
 GitHub: https://github.com/Amin-Makandar
-
----
-
-⭐ If you found this project useful, consider giving it a star!
